@@ -1,0 +1,19 @@
+# fieldservice-verification-resender-sms-resend-fieldservice-p
+
+> Python service that resends a field-service verification SMS and reports its delivery state.
+
+## What this repository proves
+
+User outcome: A typed work-order workflow that turns SMS resend and delivery events into an operator-facing next action.
+Use case: field-service-verification
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `client.resend_sms(message_id)`
+
+Infrai capabilities used: sms.resend, sms.events
+Runnable entry points: see README.md
+Verification sources: `tests/test_field_service_verification.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
